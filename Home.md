@@ -1,0 +1,1 @@
+This repository contains reverse-engineered protocol information for some Touhou games with netplay.
